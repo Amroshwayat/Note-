@@ -6,6 +6,23 @@
   height: 40vmin;
   pointer-events: none;
 }
+.iconBu{
+  transition: transform 0.2s;
+}
+.iconBu:hover {
+background-color: #282c34;
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 1);
+}
+.cardtodo{
+  transition: all 0.2s  !important;
+  margin-top: 20px;
+
+}
+.cardtodo:hover {
+padding-bottom: 5px;
+padding-top: 5px;
+  box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.3);
+}
 
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
@@ -35,4 +52,9 @@
   to {
     transform: rotate(360deg);
   }
+}
+@font-face{
+  src:url('../public/fonts/Alexandria-Black.ttf');
+  font-family:'A';
+
 }
